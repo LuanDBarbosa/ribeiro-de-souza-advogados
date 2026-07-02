@@ -1,0 +1,908 @@
+<!DOCTYPE html><html lang="pt-BR" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ribeiro de Souza Advogados</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&amp;family=Inter:wght@300;400;500;600;700&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "surface": "#f8f9fa",
+                      "secondary-fixed-dim": "#e4c546",
+                      "ink-black": "#01041A",
+                      "background": "#f8f9fa",
+                      "on-tertiary-container": "#6c7be3",
+                      "surface-container-highest": "#e1e3e4",
+                      "on-secondary": "#ffffff",
+                      "surface-container-low": "#f3f4f5",
+                      "surface-container-high": "#e7e8e9",
+                      "on-error": "#ffffff",
+                      "surface-tint": "#535b8d",
+                      "on-tertiary": "#ffffff",
+                      "surface-variant": "#e1e3e4",
+                      "tertiary-container": "#000d5f",
+                      "tertiary-fixed-dim": "#bbc3ff",
+                      "on-primary-fixed-variant": "#3b4373",
+                      "inverse-primary": "#bbc3fc",
+                      "on-secondary-fixed": "#221b00",
+                      "primary-container": "#0d1745",
+                      "tertiary": "#000000",
+                      "primary-fixed-dim": "#bbc3fc",
+                      "surface-dim": "#d9dadb",
+                      "primary": "#000000",
+                      "secondary-fixed": "#ffe170",
+                      "on-secondary-container": "#756100",
+                      "on-tertiary-fixed-variant": "#2b3ba1",
+                      "secondary-container": "#ffde5d",
+                      "on-primary-container": "#7881b5",
+                      "on-secondary-fixed-variant": "#554600",
+                      "inverse-surface": "#2e3132",
+                      "surface-container": "#edeeef",
+                      "on-primary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed": "#0d1745",
+                      "on-surface": "#191c1d",
+                      "inverse-on-surface": "#f0f1f2",
+                      "on-error-container": "#93000a",
+                      "legal-blue-muted": "#176BE0",
+                      "on-surface-variant": "#46464f",
+                      "on-background": "#191c1d",
+                      "primary-fixed": "#dee0ff",
+                      "tertiary-fixed": "#dfe0ff",
+                      "secondary": "#705d00",
+                      "error-container": "#ffdad6",
+                      "outline-variant": "#c6c5d0",
+                      "on-tertiary-fixed": "#000d5f",
+                      "surface-bright": "#f8f9fa",
+                      "parchment-white": "#FFFFFF",
+                      "outline": "#767680",
+                      "heritage-gold": "#ffe170",
+                      "midnight-navy": "#0d1745"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-padding": "80px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "container-max": "1200px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "headline-sm": [
+                              "Merriweather"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Merriweather"
+                      ],
+                      "label-caps": [
+                              "Outfit"
+                      ],
+                      "display-lg": [
+                              "Merriweather"
+                      ],
+                      "button": [
+                              "Outfit"
+                      ],
+                      "display-lg-mobile": [
+                              "Merriweather"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "button": [
+                              "14px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom gold scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d1745;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c59b27;
+            border-radius: 5px;
+            border: 2px solid #0d1745;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #e4c546;
+        }
+        /* Keyframes and classes for fadeIn-up */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .animate-delay-100 { animation-delay: 150ms; }
+        .animate-delay-200 { animation-delay: 300ms; }
+        .animate-delay-300 { animation-delay: 450ms; }
+        .btn-primary {
+            background-color: theme('colors.midnight-navy');
+            color: white;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            border-bottom-color: theme('colors.heritage-gold');
+        }
+        .btn-secondary {
+            border: 1px solid theme('colors.midnight-navy');
+            color: theme('colors.midnight-navy');
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background-color: theme('colors.midnight-navy');
+            color: white;
+        }
+        .floating-input {
+            border-bottom: 1px solid theme('colors.outline');
+            transition: border-color 0.3s ease;
+        }
+        .floating-input:focus {
+            border-bottom-color: theme('colors.heritage-gold');
+            outline: none;
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-parchment-white/95 backdrop-blur-md border-b border-surface-container-high transition-transform duration-300 transform translate-y-0" id="navbar">
+<div class="max-w-container-max mx-auto px-gutter py-4 flex justify-between items-center">
+<a class="flex items-center gap-3 shrink-0 group" href="#">
+    <img src="logo.svg" alt="Logo JR" class="h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+    <div class="h-8 w-[1px] bg-surface-container-highest"></div>
+    <div class="flex flex-col text-left">
+        <span class="font-headline text-[10px] tracking-[0.2em] font-bold text-midnight-navy uppercase leading-none">Ribeiro de Souza</span>
+        <span class="font-body text-[8px] tracking-[0.3em] text-[#99752d] uppercase mt-1 leading-none">Advocacia</span>
+    </div>
+</a>
+<nav class="hidden md:flex items-center space-x-6">
+<a class="nav-link font-button text-button uppercase tracking-widest text-[#99752d] font-semibold border-b-2 border-[#99752d] pb-1 transition-all duration-300" href="#home">Home</a>
+<a class="nav-link font-button text-button uppercase tracking-widest text-midnight-navy/80 hover:text-[#99752d] pb-1 transition-all duration-300" href="#about">Sobre Nós</a>
+<a class="nav-link font-button text-button uppercase tracking-widest text-midnight-navy/80 hover:text-[#99752d] pb-1 transition-all duration-300" href="#values">Valores</a>
+<a class="nav-link font-button text-button uppercase tracking-widest text-midnight-navy/80 hover:text-[#99752d] pb-1 transition-all duration-300" href="#practice">Áreas de Atuação</a>
+<a class="nav-link font-button text-button uppercase tracking-widest text-midnight-navy/80 hover:text-[#99752d] pb-1 transition-all duration-300" href="#contact">Contato</a>
+</nav>
+<div class="hidden md:flex items-center space-x-4">
+<a class="inline-flex bg-midnight-navy text-heritage-gold border border-heritage-gold/30 px-6 py-2.5 font-button text-button uppercase tracking-widest rounded-sm hover:bg-heritage-gold hover:text-midnight-navy hover:border-heritage-gold transition-all duration-300 items-center gap-2 shadow-sm" href="https://wa.me/5527995019273?text=Ol%C3%A1,%20preciso%20de%20uma%20consultoria." target="_blank" rel="noopener noreferrer">
+    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.588-5.946 0-6.556 5.332-11.891 11.893-11.891 3.181 0 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.481 8.403 0 6.556-5.332 11.891-11.893 11.891-2.046 0-4.047-.527-5.822-1.53l-6.171 1.648zm6.383-4.623c1.491.886 3.146 1.355 4.827 1.355 5.283 0 9.585-4.301 9.585-9.585 0-2.561-1.001-4.968-2.813-6.781-1.812-1.812-4.218-2.813-6.78-2.813-5.286 0-9.588 4.301-9.588 9.585 0 1.745.469 3.445 1.354 4.942l-.997 3.646 3.732-.999zm11.366-6.841c-.312-.156-1.848-.912-2.134-1.017-.286-.105-.494-.156-.703.156-.208.312-.807 1.017-.989 1.224-.182.208-.364.234-.676.078-.312-.156-1.316-.485-2.506-1.546-.926-.826-1.551-1.846-1.733-2.158-.182-.312-.019-.481.137-.636.141-.139.312-.364.468-.546.156-.182.208-.312.312-.52.104-.208.052-.39-.026-.546-.078-.156-.703-1.693-.963-2.315-.253-.605-.511-.523-.703-.533-.182-.01-.39-.012-.598-.012-.208 0-.546.078-.832.39-.286.312-1.092 1.067-1.092 2.601 0 1.534 1.118 3.017 1.274 3.225.156.208 2.199 3.358 5.328 4.709.744.322 1.325.514 1.777.658.748.237 1.429.204 1.967.124.6-.09 1.848-.755 2.108-1.485.26-.73.26-1.354.182-1.485-.078-.131-.286-.208-.598-.364z"/>
+    </svg>
+    <span>Fale Conosco</span>
+</a>
+</div>
+<!-- Mobile menu button -->
+<button class="md:hidden text-primary p-2 focus:outline-none" id="menu-btn" aria-label="Abrir Menu">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-50 bg-midnight-navy/95 backdrop-blur-lg transform translate-x-full transition-transform duration-300 md:hidden flex flex-col justify-center items-center gap-8">
+    <!-- Close Button -->
+    <button id="close-menu" class="absolute top-6 right-6 text-white p-2 focus:outline-none" aria-label="Fechar Menu">
+        <span class="material-symbols-outlined text-3xl">close</span>
+    </button>
+    <!-- Navigation Links -->
+    <a class="mobile-nav-link text-xl text-white font-headline tracking-widest hover:text-heritage-gold transition-colors" href="#home">Home</a>
+    <a class="mobile-nav-link text-xl text-white font-headline tracking-widest hover:text-heritage-gold transition-colors" href="#about">Sobre Nós</a>
+    <a class="mobile-nav-link text-xl text-white font-headline tracking-widest hover:text-heritage-gold transition-colors" href="#values">Valores</a>
+    <a class="mobile-nav-link text-xl text-white font-headline tracking-widest hover:text-heritage-gold transition-colors" href="#practice">Áreas de Atuação</a>
+    <a class="mobile-nav-link text-xl text-white font-headline tracking-widest hover:text-heritage-gold transition-colors" href="#contact">Contato</a>
+    <!-- CTA Button -->
+    <a class="inline-flex bg-heritage-gold text-midnight-navy px-8 py-3.5 font-button text-sm uppercase tracking-widest rounded-sm mt-4 items-center gap-2 shadow-lg" href="https://wa.me/5527995019273?text=Ol%C3%A1,%20preciso%20de%20uma%20consultoria." target="_blank" rel="noopener noreferrer">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.588-5.946 0-6.556 5.332-11.891 11.893-11.891 3.181 0 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.481 8.403 0 6.556-5.332 11.891-11.893 11.891-2.046 0-4.047-.527-5.822-1.53l-6.171 1.648zm6.383-4.623c1.491.886 3.146 1.355 4.827 1.355 5.283 0 9.585-4.301 9.585-9.585 0-2.561-1.001-4.968-2.813-6.781-1.812-1.812-4.218-2.813-6.78-2.813-5.286 0-9.588 4.301-9.588 9.585 0 1.745.469 3.445 1.354 4.942l-.997 3.646 3.732-.999zm11.366-6.841c-.312-.156-1.848-.912-2.134-1.017-.286-.105-.494-.156-.703.156-.208.312-.807 1.017-.989 1.224-.182.208-.364.234-.676.078-.312-.156-1.316-.485-2.506-1.546-.926-.826-1.551-1.846-1.733-2.158-.182-.312-.019-.481.137-.636.141-.139.312-.364.468-.546.156-.182.208-.312.312-.52.104-.208.052-.39-.026-.546-.078-.156-.703-1.693-.963-2.315-.253-.605-.511-.523-.703-.533-.182-.01-.39-.012-.598-.012-.208 0-.546.078-.832.39-.286.312-1.092 1.067-1.092 2.601 0 1.534 1.118 3.017 1.274 3.225.156.208 2.199 3.358 5.328 4.709.744.322 1.325.514 1.777.658.748.237 1.429.204 1.967.124.6-.09 1.848-.755 2.108-1.485.26-.73.26-1.354.182-1.485-.078-.131-.286-.208-.598-.364z"/>
+        </svg>
+        Fale Conosco
+    </a>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center justify-center pt-24" data-alt="A sophisticated modern law office interior with floor-to-ceiling windows overlooking a city skyline. The lighting is high-key and natural, creating a bright, authoritative atmosphere. The color palette features deep navy blues, crisp whites, and subtle gold accents on sleek minimalist furniture. The mood is professional, calm, and prestigious." id="home" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOR7sww7fLMw0eNYB6Cq1FeNbz-RElkF3A1DNXOSDtQzbjnbokK8kmPznXAspGim3fwS4N6EPZZaP1f9Di1JyToDiSS8YdYWOG9Hb9kyGXsp6I16PNLys33-Ljd-RIkP0WnWZqJ7clLL4cq0VOdyVQcolAoNiag0J2_frIJ0aLmi-JAdPQWAeAa8JTaWSKADe0tzJYLKlmSoMJkWsm80HMB81kIbkgGK1QAmZVJ1Pv52W1n4iF2KFnD8BipmPadaTpSWb5sQcfU_-n')">
+<div class="absolute inset-0 bg-gradient-to-r from-ink-black/80 to-ink-black/40"></div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full text-center md:text-left text-white">
+<img src="logo.svg" alt="Logo JR" class="h-20 w-auto object-contain mb-8 mx-auto md:mx-0 filter drop-shadow-[0_4px_8px_rgba(0,0,0,0.3)] animate-fade-in-up">
+<div class="flex items-center gap-2 mb-4 justify-center md:justify-start animate-fade-in-up animate-delay-100">
+    <span class="text-heritage-gold font-bold font-button uppercase tracking-widest text-sm bg-midnight-navy/60 px-3 py-1 rounded-sm border border-heritage-gold/20">★★★★★ Avaliação 5.0</span>
+    <span class="text-white font-bold font-button uppercase tracking-widest text-sm bg-white/10 px-3 py-1 rounded-sm">40+ Anos de Experiência</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6 max-w-3xl animate-fade-in-up animate-delay-200">
+                    Ribeiro de Souza Advocacia Especializada
+                </h1>
+<p class="font-body-lg text-body-lg mb-8 max-w-2xl text-surface-container-low animate-fade-in-up animate-delay-300">
+                    Com sede em Vila Velha – ES, atuamos com mais de 40 anos de experiência em consultoria empresarial e mais de 30 anos na área jurídica pessoal. Oferecemos assessoria completa para pessoas físicas e empresas com qualidade, segurança e eficiência.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start animate-fade-in-up animate-delay-300">
+<a class="btn-primary bg-heritage-gold text-midnight-navy hover:bg-white px-8 py-4 font-button text-button uppercase tracking-widest text-center rounded-sm" href="https://wa.me/5527995019273?text=Ol%C3%A1,%20preciso%20de%20uma%20consultoria." target="_blank" rel="noopener noreferrer">
+                        Converse já
+                    </a>
+<a class="btn-secondary text-white border-white hover:bg-white hover:text-midnight-navy px-8 py-4 font-button text-button uppercase tracking-widest text-center rounded-sm" href="#practice">
+                        Nossos Serviços
+                    </a>
+</div>
+</div>
+</section>
+<!-- Values Section -->
+<section class="py-section-padding bg-surface" id="values">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Valores & Diferenciais</h2>
+<div class="w-16 h-1 bg-heritage-gold mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Value 1 -->
+<div class="p-8 bg-surface-container-lowest border border-surface-container-high flex flex-col items-start text-left group hover:border-heritage-gold transition-colors duration-300">
+<div class="w-14 h-14 rounded-sm bg-midnight-navy/5 text-midnight-navy group-hover:bg-midnight-navy group-hover:text-heritage-gold flex items-center justify-center mb-6 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl transition-transform duration-300 group-hover:scale-110">explore</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Nossa Missão</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Oferecer soluções jurídicas completas, seguras e eficientes, com atendimento humanizado, transparência e excelência profissional, buscando sempre a melhor estratégia para cada caso.</p>
+</div>
+<!-- Value 2 -->
+<div class="p-8 bg-surface-container-lowest border border-surface-container-high flex flex-col items-start text-left group hover:border-heritage-gold transition-colors duration-300">
+<div class="w-14 h-14 rounded-sm bg-midnight-navy/5 text-midnight-navy group-hover:bg-midnight-navy group-hover:text-heritage-gold flex items-center justify-center mb-6 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl transition-transform duration-300 group-hover:scale-110">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Nossos Valores</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Atuamos com ética, transparência e responsabilidade. Prezamos pela excelência, confiança mútua e segurança jurídica em todas as nossas relações e representações.</p>
+</div>
+<!-- Value 3 -->
+<div class="p-8 bg-surface-container-lowest border border-surface-container-high flex flex-col items-start text-left group hover:border-heritage-gold transition-colors duration-300">
+<div class="w-14 h-14 rounded-sm bg-midnight-navy/5 text-midnight-navy group-hover:bg-midnight-navy group-hover:text-heritage-gold flex items-center justify-center mb-6 transition-all duration-300">
+<span class="material-symbols-outlined text-3xl transition-transform duration-300 group-hover:scale-110">diamond</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Diferenciais</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Infraestrutura com tecnologia moderna, equipe preparada e flexibilidade total: oferecemos atendimento personalizado em sua residência, empresa ou escritório.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Us Section -->
+<section class="py-section-padding bg-parchment-white" id="about">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col lg:flex-row items-center gap-12">
+<div class="w-full lg:w-1/2">
+<img class="w-full h-[600px] object-cover object-[center_27%] rounded-sm grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl border border-surface-container-high" alt="Dr. Ribeiro de Souza - Advocacia Especializada" src="lawyer_hero.png">
+</div>
+<div class="w-full lg:w-1/2">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Sobre o Escritório</h2>
+<div class="w-16 h-1 bg-heritage-gold mb-8"></div>
+<div class="space-y-6 font-body-lg text-body-lg text-on-surface-variant">
+<p class="">
+                            A Advocacia Ribeiro de Souza, com sede em Vila Velha – ES, atua de forma dedicada na orientação jurídica e na busca das melhores soluções estratégicas para cada cliente, oferecendo assessoria completa para pessoas físicas e empresas.
+                        </p>
+<p class="">
+                            Contamos com mais de 40 anos de sólida experiência em consultoria empresarial e mais de 30 anos de forte atuação na área jurídica pessoal. Unimos tradição, conhecimento profundo das leis e uma abordagem prática focada em resultados rápidos e seguros.
+                        </p>
+<p class="">
+                            Nossa infraestrutura tecnológica própria foi projetada para garantir total eficiência e confidencialidade. Oferecemos flexibilidade única de atendimento presencial em sua residência, empresa ou escritório, atendendo com total agilidade Vila Velha e região.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Process Timeline Section -->
+<section class="py-section-padding bg-surface border-t border-surface-container-high animate-fade-in-up" id="process">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Como Trabalhamos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Um método estruturado, ético e focado na transparência para garantir a melhor defesa dos seus interesses.</p>
+<div class="w-16 h-1 bg-heritage-gold mx-auto mt-4"></div>
+</div>
+
+<div class="relative">
+<!-- Vertical Line in Desktop -->
+<div class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] bg-heritage-gold/20 hidden lg:block"></div>
+
+<!-- Timeline Step 1 -->
+<div class="relative flex flex-col lg:flex-row items-center lg:justify-between mb-12 lg:mb-16 group">
+    <div class="w-full lg:w-[45%] flex flex-col items-center lg:items-end text-center lg:text-right order-2 lg:order-1 mt-4 lg:mt-0">
+        <span class="text-heritage-gold font-bold font-button uppercase tracking-widest text-xs mb-1">Passo 01</span>
+        <h3 class="font-headline-sm text-lg text-primary font-bold mb-2 group-hover:text-heritage-gold transition-colors">Primeiro Contato e Análise</h3>
+        <p class="font-body-md text-sm text-on-surface-variant max-w-md">Entendemos os detalhes do seu caso e analisamos preliminarmente as leis aplicáveis, agendando um atendimento rápido presencial ou online.</p>
+    </div>
+    <!-- Badge Indicator -->
+    <div class="w-12 h-12 rounded-full bg-midnight-navy border-4 border-parchment-white text-heritage-gold flex items-center justify-center font-bold relative z-10 order-1 lg:order-2 shadow-md shrink-0 group-hover:scale-110 transition-transform duration-300">
+        <span class="material-symbols-outlined text-xl">chat</span>
+    </div>
+    <div class="w-full lg:w-[45%] order-3 hidden lg:block"></div>
+</div>
+
+<!-- Timeline Step 2 -->
+<div class="relative flex flex-col lg:flex-row items-center lg:justify-between mb-12 lg:mb-16 group">
+    <div class="w-full lg:w-[45%] order-1 hidden lg:block"></div>
+    <!-- Badge Indicator -->
+    <div class="w-12 h-12 rounded-full bg-midnight-navy border-4 border-parchment-white text-heritage-gold flex items-center justify-center font-bold relative z-10 order-1 lg:order-2 shadow-md shrink-0 group-hover:scale-110 transition-transform duration-300">
+        <span class="material-symbols-outlined text-xl">search</span>
+    </div>
+    <div class="w-full lg:w-[45%] flex flex-col items-center lg:items-start text-center lg:text-left order-2 lg:order-3 mt-4 lg:mt-0">
+        <span class="text-heritage-gold font-bold font-button uppercase tracking-widest text-xs mb-1">Passo 02</span>
+        <h3 class="font-headline-sm text-lg text-primary font-bold mb-2 group-hover:text-heritage-gold transition-colors">Estratégia Jurídica sob Medida</h3>
+        <p class="font-body-md text-sm text-on-surface-variant max-w-md">Elaboramos um parecer técnico estratégico com as melhores vias de solução (consensual ou litigiosa), minimizando riscos e custos desnecessários.</p>
+    </div>
+</div>
+
+<!-- Timeline Step 3 -->
+<div class="relative flex flex-col lg:flex-row items-center lg:justify-between mb-12 lg:mb-16 group">
+    <div class="w-full lg:w-[45%] flex flex-col items-center lg:items-end text-center lg:text-right order-2 lg:order-1 mt-4 lg:mt-0">
+        <span class="text-heritage-gold font-bold font-button uppercase tracking-widest text-xs mb-1">Passo 03</span>
+        <h3 class="font-headline-sm text-lg text-primary font-bold mb-2 group-hover:text-heritage-gold transition-colors">Defesa Ativa e Negociação</h3>
+        <p class="font-body-md text-sm text-on-surface-variant max-w-md">Ingressamos com a ação jurídica ou iniciamos os termos de acordo. Atuamos com vigor e rigor técnico defendendo cada direito assegurado.</p>
+    </div>
+    <!-- Badge Indicator -->
+    <div class="w-12 h-12 rounded-full bg-midnight-navy border-4 border-parchment-white text-heritage-gold flex items-center justify-center font-bold relative z-10 order-1 lg:order-2 shadow-md shrink-0 group-hover:scale-110 transition-transform duration-300">
+        <span class="material-symbols-outlined text-xl">gavel</span>
+    </div>
+    <div class="w-full lg:w-[45%] order-3 hidden lg:block"></div>
+</div>
+
+<!-- Timeline Step 4 -->
+<div class="relative flex flex-col lg:flex-row items-center lg:justify-between group">
+    <div class="w-full lg:w-[45%] order-1 hidden lg:block"></div>
+    <!-- Badge Indicator -->
+    <div class="w-12 h-12 rounded-full bg-midnight-navy border-4 border-parchment-white text-heritage-gold flex items-center justify-center font-bold relative z-10 order-1 lg:order-2 shadow-md shrink-0 group-hover:scale-110 transition-transform duration-300">
+        <span class="material-symbols-outlined text-xl">assignment_turned_in</span>
+    </div>
+    <div class="w-full lg:w-[45%] flex flex-col items-center lg:items-start text-center lg:text-left order-2 lg:order-3 mt-4 lg:mt-0">
+        <span class="text-heritage-gold font-bold font-button uppercase tracking-widest text-xs mb-1">Passo 04</span>
+        <h3 class="font-headline-sm text-lg text-primary font-bold mb-2 group-hover:text-heritage-gold transition-colors">Reporte e Conclusão</h3>
+        <p class="font-body-md text-sm text-on-surface-variant max-w-md">Você recebe atualizações detalhadas de cada movimentação importante até a conclusão do processo, de forma clara, simples e sem termos técnicos complexos.</p>
+    </div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Practice Areas Section -->
+<section class="py-section-padding bg-surface border-t border-surface-container-high" id="practice">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Áreas de Atuação</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Atuamos com dedicação em diversas áreas do direito para proteger e defender seus direitos.</p>
+<div class="w-16 h-1 bg-heritage-gold mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+<!-- Area 1 -->
+<div class="p-8 bg-parchment-white border border-surface-container-high rounded-sm flex flex-col items-start group hover:border-heritage-gold hover:shadow-[0_12px_24px_rgba(13,23,69,0.06)] transition-all duration-300">
+<div class="w-12 h-12 rounded-sm bg-midnight-navy/5 text-midnight-navy group-hover:bg-midnight-navy group-hover:text-heritage-gold flex items-center justify-center mb-6 transition-all duration-300">
+<span class="material-symbols-outlined text-2xl transition-transform duration-300 group-hover:scale-110">gavel</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Direito Trabalhista</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Defendemos seus direitos trabalhistas com vasta experiência e atenção personalizada, buscando soluções seguras e transparentes.</p>
+</div>
+<!-- Area 2 -->
+<div class="p-8 bg-parchment-white border border-surface-container-high rounded-sm flex flex-col items-start group hover:border-heritage-gold hover:shadow-[0_12px_24px_rgba(13,23,69,0.06)] transition-all duration-300">
+<div class="w-12 h-12 rounded-sm bg-midnight-navy/5 text-midnight-navy group-hover:bg-midnight-navy group-hover:text-heritage-gold flex items-center justify-center mb-6 transition-all duration-300">
+<span class="material-symbols-outlined text-2xl transition-transform duration-300 group-hover:scale-110">description</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Direito Civil & Contratos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Assistência completa em causas cíveis com foco na resolução eficaz, além de elaboração, análise e revisão técnica de contratos.</p>
+</div>
+<!-- Area 3 -->
+<div class="p-8 bg-parchment-white border border-surface-container-high rounded-sm flex flex-col items-start group hover:border-heritage-gold hover:shadow-[0_12px_24px_rgba(13,23,69,0.06)] transition-all duration-300">
+<div class="w-12 h-12 rounded-sm bg-midnight-navy/5 text-midnight-navy group-hover:bg-midnight-navy group-hover:text-heritage-gold flex items-center justify-center mb-6 transition-all duration-300">
+<span class="material-symbols-outlined text-2xl transition-transform duration-300 group-hover:scale-110">business_center</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Consultoria Jurídica</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Consultoria jurídica clara e dedicada para orientar processos, renegociar dívidas bancárias e garantir plena conformidade e proteção legal.</p>
+</div>
+</div>
+
+<!-- Other Areas (Chips) -->
+<div class="bg-parchment-white p-8 border border-surface-container-high rounded-sm">
+<h4 class="font-headline-sm text-headline-sm text-midnight-navy mb-6 text-center">Outras Especialidades</h4>
+<div class="flex flex-wrap justify-center gap-3">
+<span class="px-4 py-2 bg-surface-container-low text-midnight-navy font-body-md text-sm rounded-full border border-surface-container-high">Inventários & Divórcios</span>
+<span class="px-4 py-2 bg-surface-container-low text-midnight-navy font-body-md text-sm rounded-full border border-surface-container-high">Cobranças & Renegociações de Dívidas</span>
+<span class="px-4 py-2 bg-surface-container-low text-midnight-navy font-body-md text-sm rounded-full border border-surface-container-high">Dívidas Bancárias</span>
+<span class="px-4 py-2 bg-surface-container-low text-midnight-navy font-body-md text-sm rounded-full border border-surface-container-high">Recuperação de Créditos Tributários</span>
+<span class="px-4 py-2 bg-surface-container-low text-midnight-navy font-body-md text-sm rounded-full border border-surface-container-high">Precatórios</span>
+<span class="px-4 py-2 bg-surface-container-low text-midnight-navy font-body-md text-sm rounded-full border border-surface-container-high">Direito Imobiliário & Contratos</span>
+<span class="px-4 py-2 bg-surface-container-low text-midnight-navy font-body-md text-sm rounded-full border border-surface-container-high">Direitos de Propriedade</span>
+<span class="px-4 py-2 bg-surface-container-low text-midnight-navy font-body-md text-sm rounded-full border border-surface-container-high">Aposentadorias & Previdenciário</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-section-padding bg-parchment-white border-t border-surface-container-high" id="testimonials">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Depoimentos dos Nossos Clientes</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A satisfação e a tranquilidade jurídica de quem confia no nosso trabalho são o nosso maior compromisso.</p>
+<div class="w-16 h-1 bg-heritage-gold mx-auto mt-4"></div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <!-- Testimonial 1 -->
+    <div class="p-8 bg-surface border border-surface-container-high rounded-sm flex flex-col justify-between hover:shadow-xl hover:border-heritage-gold transition-all duration-300 relative group">
+        <!-- Quote Icon -->
+        <span class="absolute top-6 right-8 text-6xl text-heritage-gold/10 font-serif group-hover:text-heritage-gold/20 transition-colors">“</span>
+        <div>
+            <!-- Stars -->
+            <div class="flex gap-1 text-heritage-gold mb-6">
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+            </div>
+            <p class="font-body-md text-sm text-on-surface-variant italic mb-6 leading-relaxed">
+                "Excelente profissional, muito atencioso e dedicado na condução de todas as etapas. Explicou cada detalhe do processo de forma clara, o que me trouxe muita tranquilidade. Recomendo muito!"
+            </p>
+        </div>
+        <div class="border-t border-surface-container-high pt-4 mt-auto">
+            <h4 class="font-headline text-sm font-bold text-midnight-navy">Mariana S.</h4>
+            <span class="font-body text-[11px] text-on-surface-variant/70">Ação de Direito Trabalhista</span>
+        </div>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="p-8 bg-surface border border-surface-container-high rounded-sm flex flex-col justify-between hover:shadow-xl hover:border-heritage-gold transition-all duration-300 relative group">
+        <!-- Quote Icon -->
+        <span class="absolute top-6 right-8 text-6xl text-heritage-gold/10 font-serif group-hover:text-heritage-gold/20 transition-colors">“</span>
+        <div>
+            <!-- Stars -->
+            <div class="flex gap-1 text-heritage-gold mb-6">
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+            </div>
+            <p class="font-body-md text-sm text-on-surface-variant italic mb-6 leading-relaxed">
+                "Contratei a assessoria para uma renegociação de contrato comercial bastante complexa da minha empresa. O resultado superou as expectativas, com redução significativa de riscos e muita agilidade técnica."
+            </p>
+        </div>
+        <div class="border-t border-surface-container-high pt-4 mt-auto">
+            <h4 class="font-headline text-sm font-bold text-midnight-navy">Ricardo F.</h4>
+            <span class="font-body text-[11px] text-on-surface-variant/70">Consultoria Contratual Empresarial</span>
+        </div>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div class="p-8 bg-surface border border-surface-container-high rounded-sm flex flex-col justify-between hover:shadow-xl hover:border-heritage-gold transition-all duration-300 relative group">
+        <!-- Quote Icon -->
+        <span class="absolute top-6 right-8 text-6xl text-heritage-gold/10 font-serif group-hover:text-heritage-gold/20 transition-colors">“</span>
+        <div>
+            <!-- Stars -->
+            <div class="flex gap-1 text-heritage-gold mb-6">
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+                <span class="material-symbols-outlined text-lg fill-current">star</span>
+            </div>
+            <p class="font-body-md text-sm text-on-surface-variant italic mb-6 leading-relaxed">
+                "Fui muito bem atendido desde a primeira consulta. O doutor se mostrou extremamente competente no caso da minha família, apresentando soluções de inventário muito mais céleres do que imaginávamos."
+            </p>
+        </div>
+        <div class="border-t border-surface-container-high pt-4 mt-auto">
+            <h4 class="font-headline text-sm font-bold text-midnight-navy">Helena M.</h4>
+            <span class="font-body text-[11px] text-on-surface-variant/70">Direito Civil e Sucessões</span>
+        </div>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-section-padding bg-surface border-t border-surface-container-high" id="faq">
+<div class="max-w-container-max mx-auto px-gutter max-w-4xl">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Perguntas Frequentes (FAQ)</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Esclareça suas principais dúvidas sobre o atendimento, funcionamento de consultas e acompanhamento processual.</p>
+<div class="w-16 h-1 bg-heritage-gold mx-auto mt-4"></div>
+</div>
+
+<div class="space-y-4">
+    <!-- FAQ Item 1 -->
+    <div class="border border-surface-container-high rounded-sm bg-parchment-white overflow-hidden transition-all duration-300">
+        <button class="faq-toggle w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+            <span class="font-headline text-base md:text-lg font-bold text-midnight-navy">Qual é o horário de atendimento do escritório?</span>
+            <span class="material-symbols-outlined text-heritage-gold transition-transform duration-300 pointer-events-none">expand_more</span>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+            <div class="px-6 pb-6 text-sm md:text-base text-on-surface-variant leading-relaxed">
+                Nosso horário de expediente institucional para consultas agendadas é de segunda a sexta-feira, das 09h às 18h. No entanto, para casos de urgência ou emergência jurídica pessoal, mantemos um **Plantão 24h via WhatsApp** para assegurar total retaguarda aos nossos clientes.
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Item 2 -->
+    <div class="border border-surface-container-high rounded-sm bg-parchment-white overflow-hidden transition-all duration-300">
+        <button class="faq-toggle w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+            <span class="font-headline text-base md:text-lg font-bold text-midnight-navy">Como funciona a primeira consulta com o advogado?</span>
+            <span class="material-symbols-outlined text-heritage-gold transition-transform duration-300 pointer-events-none">expand_more</span>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+            <div class="px-6 pb-6 text-sm md:text-base text-on-surface-variant leading-relaxed">
+                Na primeira consulta, realizamos um diagnóstico completo da sua situação. Você poderá expor os fatos, apresentar documentos de suporte e nós avaliaremos as possibilidades jurídicas, riscos envolvidos e a melhor estratégia a ser adotada. Esse atendimento inicial pode ser presencial ou online por videoconferência.
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Item 3 -->
+    <div class="border border-surface-container-high rounded-sm bg-parchment-white overflow-hidden transition-all duration-300">
+        <button class="faq-toggle w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+            <span class="font-headline text-base md:text-lg font-bold text-midnight-navy">O atendimento pode ser feito na minha empresa ou residência?</span>
+            <span class="material-symbols-outlined text-heritage-gold transition-transform duration-300 pointer-events-none">expand_more</span>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+            <div class="px-6 pb-6 text-sm md:text-base text-on-surface-variant leading-relaxed">
+                Sim! Um dos nossos grandes diferenciais é a flexibilidade de atendimento. Entendemos a rotina corrida de nossos clientes, por isso oferecemos a facilidade de realizar reuniões e consultas de forma presencial no local de sua preferência (seja em sua residência, sede de sua empresa ou no próprio escritório) em Vila Velha e região.
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Item 4 -->
+    <div class="border border-surface-container-high rounded-sm bg-parchment-white overflow-hidden transition-all duration-300">
+        <button class="faq-toggle w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+            <span class="font-headline text-base md:text-lg font-bold text-midnight-navy">Quais documentos preciso providenciar para a primeira análise?</span>
+            <span class="material-symbols-outlined text-heritage-gold transition-transform duration-300 pointer-events-none">expand_more</span>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+            <div class="px-6 pb-6 text-sm md:text-base text-on-surface-variant leading-relaxed">
+                Isso varia de acordo com a área do direito. Geralmente, solicitamos documentos pessoais (RG, CPF, Comprovante de Residência) e as provas iniciais do seu caso (por exemplo, contratos, mensagens de texto, extratos bancários, carteira de trabalho ou contracheques). No momento do contato inicial, informaremos a lista precisa para o seu caso.
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Item 5 -->
+    <div class="border border-surface-container-high rounded-sm bg-parchment-white overflow-hidden transition-all duration-300">
+        <button class="faq-toggle w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+            <span class="font-headline text-base md:text-lg font-bold text-midnight-navy">Como serei atualizado sobre as movimentações do meu processo?</span>
+            <span class="material-symbols-outlined text-heritage-gold transition-transform duration-300 pointer-events-none">expand_more</span>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+            <div class="px-6 pb-6 text-sm md:text-base text-on-surface-variant leading-relaxed">
+                Prezamos pela transparência total. Nosso escritório possui um fluxo ativo de comunicação. Sempre que houver uma movimentação processual relevante (como audiências, decisões liminares ou sentenças), nossa equipe entrará em contato via WhatsApp ou e-mail explicando o andamento em linguagem simples e descomplicada.
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- Location Section -->
+<section class="py-section-padding bg-parchment-white border-t border-surface-container-high" id="contact">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Estamos Aqui</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Prontos para ajudar você sempre que precisar com assessoria jurídica qualificada</p>
+<div class="w-16 h-1 bg-heritage-gold mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+<div class="lg:col-span-2 relative h-[450px] bg-surface-container-highest rounded-sm overflow-hidden border border-surface-container-high group">
+<div class="absolute inset-0 bg-midnight-navy/5 group-hover:bg-transparent transition-colors duration-700"></div>
+<iframe allowfullscreen="" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=R.+Pedro+Palacios,+75+-+Prainha,+Vila+Velha+-+ES&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="border:0; filter: grayscale(1) contrast(1.2) opacity(0.8);" width="100%">
+</iframe>
+</div>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-sm bg-midnight-navy/5 text-heritage-gold flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-xl">location_on</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-midnight-navy mb-2">Endereço</h4>
+<p class="font-body-lg text-body-lg text-on-surface-variant">R. Pedro Palácios, 75 - Prainha<br>Vila Velha - ES, 29100-310</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-sm bg-midnight-navy/5 text-heritage-gold flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-xl">call</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-midnight-navy mb-2">WhatsApp / Telefone</h4>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+    <a href="https://wa.me/5527995019273?text=Ol%C3%A1,%20preciso%20de%20uma%20consultoria." target="_blank" rel="noopener noreferrer" class="hover:text-secondary hover:underline transition-all">+55 (27) 99501-9273</a>
+</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-sm bg-midnight-navy/5 text-heritage-gold flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-xl">mail</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-midnight-navy mb-2">E-mail</h4>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+    <a href="mailto:contato@advribeirodesouza.com.br" class="hover:text-secondary hover:underline transition-all">contato@advribeirodesouza.com.br</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary-container border-t border-on-primary-container/10 text-white font-body-md">
+    <!-- Top Footer: Grid Layout -->
+    <div class="max-w-container-max mx-auto px-gutter py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <!-- Column 1: Brand Info -->
+        <div class="flex flex-col items-start gap-4">
+            <div class="flex items-center gap-3">
+                <img src="logo.svg" alt="Logo JR" class="h-12 w-auto object-contain">
+                <span class="font-headline-sm text-headline-sm text-heritage-gold font-bold tracking-wider">JR</span>
+            </div>
+            <p class="text-on-primary-container/70 text-sm leading-relaxed mt-2">
+                Ribeiro de Souza Advocacia Especializada. Mais de 40 anos de sólida tradição e compromisso ético na defesa de seus direitos.
+            </p>
+            <div class="flex items-center gap-4 mt-4">
+                <a href="https://www.instagram.com/advribeirodesouza" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-on-primary-container/80 hover:bg-heritage-gold hover:text-midnight-navy transition-all duration-300" aria-label="Instagram">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61574304197917" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-on-primary-container/80 hover:bg-heritage-gold hover:text-midnight-navy transition-all duration-300" aria-label="Facebook">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="flex flex-col items-start gap-4">
+            <h4 class="font-headline-sm text-sm text-heritage-gold font-bold uppercase tracking-widest border-b border-heritage-gold/20 pb-2 w-full">Navegação</h4>
+            <ul class="flex flex-col gap-2.5 text-sm text-on-primary-container/80">
+                <li><a href="#home" class="hover:text-heritage-gold transition-colors">Home</a></li>
+                <li><a href="#about" class="hover:text-heritage-gold transition-colors">Sobre Nós</a></li>
+                <li><a href="#values" class="hover:text-heritage-gold transition-colors">Valores & Diferenciais</a></li>
+                <li><a href="#practice" class="hover:text-heritage-gold transition-colors">Áreas de Atuação</a></li>
+                <li><a href="#contact" class="hover:text-heritage-gold transition-colors">Fale Conosco</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Practice Areas -->
+        <div class="flex flex-col items-start gap-4">
+            <h4 class="font-headline-sm text-sm text-heritage-gold font-bold uppercase tracking-widest border-b border-heritage-gold/20 pb-2 w-full">Especialidades</h4>
+            <ul class="flex flex-col gap-2.5 text-sm text-on-primary-container/80">
+                <li><a href="#practice" class="hover:text-heritage-gold transition-colors">Direito Trabalhista</a></li>
+                <li><a href="#practice" class="hover:text-heritage-gold transition-colors">Direito Civil & Contratos</a></li>
+                <li><a href="#practice" class="hover:text-heritage-gold transition-colors">Consultoria Jurídica</a></li>
+                <li><a href="#practice" class="hover:text-heritage-gold transition-colors">Inventários e Sucessões</a></li>
+                <li><a href="#practice" class="hover:text-heritage-gold transition-colors">Direito Previdenciário</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Contact & Hours -->
+        <div class="flex flex-col items-start gap-4">
+            <h4 class="font-headline-sm text-sm text-heritage-gold font-bold uppercase tracking-widest border-b border-heritage-gold/20 pb-2 w-full">Contatos & Expediente</h4>
+            <ul class="flex flex-col gap-3 text-sm text-on-primary-container/80">
+                <li class="flex items-start gap-2">
+                    <span class="material-symbols-outlined text-base text-heritage-gold shrink-0 mt-0.5">location_on</span>
+                    <span>R. Pedro Palácios, 75 - Prainha, Vila Velha - ES, 29100-310</span>
+                </li>
+                <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base text-heritage-gold shrink-0">call</span>
+                    <a href="https://wa.me/5527995019273?text=Ol%C3%A1,%20preciso%20de%20uma%20consultoria." target="_blank" rel="noopener noreferrer" class="hover:text-heritage-gold hover:underline transition-colors">+55 (27) 99501-9273</a>
+                </li>
+                <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base text-heritage-gold shrink-0">mail</span>
+                    <a href="mailto:contato@advribeirodesouza.com.br" class="hover:text-heritage-gold hover:underline transition-colors">contato@advribeirodesouza.com.br</a>
+                </li>
+                <li class="flex items-center gap-2 mt-2 pt-2 border-t border-on-primary-container/10 w-full text-xs">
+                    <span class="w-2 h-2 rounded-full bg-[#25D366] animate-pulse"></span>
+                    <span class="font-semibold text-heritage-gold">Plantão 24h para Urgências</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Bottom Sub-Footer -->
+    <div class="border-t border-on-primary-container/10 bg-black/10">
+        <div class="max-w-container-max mx-auto px-gutter py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-on-primary-container/60">
+            <div class="text-center md:text-left">
+                © 2026 Ribeiro de Souza Advocacia Especializada. Todos os direitos reservados.
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-on-primary transition-colors">Política de Privacidade</a>
+                <a href="#" class="hover:text-on-primary transition-colors">Termos de Uso</a>
+                <a href="#" class="hover:text-on-primary transition-colors">Aviso Legal</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+        // Simple sticky header logic
+        let lastScrollTop = 0;
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                // Scroll down
+                navbar.style.transform = 'translateY(-100%)';
+            } else {
+                // Scroll up
+                navbar.style.transform = 'translateY(0)';
+            }
+            lastScrollTop = scrollTop;
+        });
+
+        // Mobile Menu Toggle Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.remove('translate-x-full');
+                mobileMenu.classList.add('translate-x-0');
+            });
+        }
+
+        if (closeMenuBtn && mobileMenu) {
+            closeMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.remove('translate-x-0');
+                mobileMenu.classList.add('translate-x-full');
+            });
+        }
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('translate-x-0');
+                mobileMenu.classList.add('translate-x-full');
+            });
+        });
+
+        // Dynamic Scroll Section Highlighter Logic
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= sectionTop - 180) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-[#99752d]', 'border-b-2', 'border-[#99752d]', 'font-semibold');
+                link.classList.add('text-midnight-navy/80');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.classList.remove('text-midnight-navy/80');
+                    link.classList.add('text-[#99752d]', 'border-b-2', 'border-[#99752d]', 'font-semibold');
+                }
+            });
+        });
+
+        // FAQ Accordion Toggle Logic
+        const faqToggles = document.querySelectorAll('.faq-toggle');
+
+        faqToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const content = toggle.nextElementSibling;
+                const icon = toggle.querySelector('.material-symbols-outlined');
+                
+                // Toggle max-height
+                if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                    content.style.maxHeight = '0px';
+                    icon.style.transform = 'rotate(0deg)';
+                    toggle.parentElement.classList.remove('border-heritage-gold', 'shadow-md');
+                } else {
+                    // Close other FAQs
+                    faqToggles.forEach(otherToggle => {
+                        const otherContent = otherToggle.nextElementSibling;
+                        const otherIcon = otherToggle.querySelector('.material-symbols-outlined');
+                        otherContent.style.maxHeight = '0px';
+                        otherIcon.style.transform = 'rotate(0deg)';
+                        otherToggle.parentElement.classList.remove('border-heritage-gold', 'shadow-md');
+                    });
+                    
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                    toggle.parentElement.classList.add('border-heritage-gold', 'shadow-md');
+                }
+            });
+        });
+    </script>
+
+<a href="https://wa.me/5527995019273?text=Ol%C3%A1,%20preciso%20de%20uma%20consultoria." target="_blank" rel="noopener noreferrer" class="fixed bottom-10 right-10 z-50 flex items-center gap-2 bg-[#25D366] text-white px-4 py-2.5 rounded-full shadow-2xl hover:bg-[#20ba5a] hover:scale-105 active:scale-95 transition-all duration-300 group" aria-label="Fale conosco pelo WhatsApp">
+    <span class="font-button text-xs tracking-wider uppercase font-bold hidden sm:inline-block pl-1">Fale Conosco</span>
+    <div class="relative w-8 h-8 flex items-center justify-center shrink-0">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-6 h-6 transition-transform duration-300 group-hover:rotate-12">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.588-5.946 0-6.556 5.332-11.891 11.893-11.891 3.181 0 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.481 8.403 0 6.556-5.332 11.891-11.893 11.891-2.046 0-4.047-.527-5.822-1.53l-6.171 1.648zm6.383-4.623c1.491.886 3.146 1.355 4.827 1.355 5.283 0 9.585-4.301 9.585-9.585 0-2.561-1.001-4.968-2.813-6.781-1.812-1.812-4.218-2.813-6.78-2.813-5.286 0-9.588 4.301-9.588 9.585 0 1.745.469 3.445 1.354 4.942l-.997 3.646 3.732-.999zm11.366-6.841c-.312-.156-1.848-.912-2.134-1.017-.286-.105-.494-.156-.703.156-.208.312-.807 1.017-.989 1.224-.182.208-.364.234-.676.078-.312-.156-1.316-.485-2.506-1.546-.926-.826-1.551-1.846-1.733-2.158-.182-.312-.019-.481.137-.636.141-.139.312-.364.468-.546.156-.182.208-.312.312-.52.104-.208.052-.39-.026-.546-.078-.156-.703-1.693-.963-2.315-.253-.605-.511-.523-.703-.533-.182-.01-.39-.012-.598-.012-.208 0-.546.078-.832.39-.286.312-1.092 1.067-1.092 2.601 0 1.534 1.118 3.017 1.274 3.225.156.208 2.199 3.358 5.328 4.709.744.322 1.325.514 1.777.658.748.237 1.429.204 1.967.124.6-.09 1.848-.755 2.108-1.485.26-.73.26-1.354.182-1.485-.078-.131-.286-.208-.598-.364z"></path></svg>
+    </div>
+</a></body></html>
